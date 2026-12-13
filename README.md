@@ -6,10 +6,10 @@ I am interested in Web Development, Cybersecurity, and Artificial Intelligence. 
 
 ## 🛠️ Technical Skills
 
-- **Programming: C(Basics), Java (Basics), Python (Basics)
-- **Web Development:HTML, CSS, Streamlit
-- **Database:SQL
-- **Tools:VS Code, GitHub, DB Browser for SQL
+- Programming: C(Basics), Java (Basics), Python (Basics)
+- Web Development:HTML, CSS, Streamlit
+- Database:SQL
+- Tools:VS Code, GitHub, DB Browser for SQL
 
 ## 💻 Projects
 
